@@ -14,7 +14,7 @@ Login Kit offers the following scopes:
 Login Kit iOS gives you access to two Snapchat features, login and identity. Logging in via Snapchat removes the obstacles of signup and login for new users. The display name and Bitmoji avatar give users a familiar identity within your app.
 
 ### Requirements
-* Client ID from the developer portal ![pending snapchat support](images/pendingSupport.png)
+* Client ID from the developer portal ![pending snapchat support](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/tree/master/images/pendingSupport.png)
 * iOS version 10.0+
 
 ### Getting started
