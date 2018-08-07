@@ -6,15 +6,15 @@ Scopes let your application declare which Login Kit features it wants access to.
 
 Login Kit offers the following scopes:
 
-https://auth.snapchat.com/oauth2/api/user.external_id: Grants access to a stable user ID specific to your app
-https://auth.snapchat.com/oauth2/api/user.display_name: Grants access to the user's Snapchat display name
-https://auth.snapchat.com/oauth2/api/user.bitmoji.avatar: Grants access to the user's Bitmoji avatar; toggleable by user
+* https://auth.snapchat.com/oauth2/api/user.external_id: Grants access to a stable user ID specific to your app
+* https://auth.snapchat.com/oauth2/api/user.display_name: Grants access to the user's Snapchat display name
+* https://auth.snapchat.com/oauth2/api/user.bitmoji.avatar: Grants access to the user's Bitmoji avatar; toggleable by user
 
 ## iOS
 Login Kit iOS gives you access to two Snapchat features, login and identity. Logging in via Snapchat removes the obstacles of signup and login for new users. The display name and Bitmoji avatar give users a familiar identity within your app.
 
 ### Requirements
-* Client ID from the developer portal
+* Client ID from the developer portal ![pending snapchat support](/images/pendingSupport.png)
 * iOS version 10.0+
 
 ### Getting started
@@ -27,5 +27,6 @@ In your app project in Xcode, add SCSDKCoreKit.framework and SCSDKLoginKit.frame
 * SCSDKScopes (string-array): The scopes of access your application will request from the user; see Understanding Scopes section above
 * LSApplicationQueriesSchemes (string-array): Must contain snapchat, bitmoji-sdk, and itms-apps
 * CFBundleURLSchemes (string-array): Must contain your redirect URL’s scheme — so if your redirect URL is my-app://abc/xy/z, this field would contain my-app
-Note: In the Snap Kit developer portal, add the same URL you put in Info.plist to your app's Redirect URLs. Without this, you'll get an error when your app tries to open Snapchat for OAuth.
+
+**Note:** In the [Snap Kit developer portal](https://kit.snapchat.com/portal/apps/), add the same URL you put in Info.plist to your app's Redirect URLs. Without this, you'll get an error when your app tries to open Snapchat for OAuth.
 
