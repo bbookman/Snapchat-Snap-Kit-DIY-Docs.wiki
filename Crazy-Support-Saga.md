@@ -1,0 +1,1 @@
+Obtaining the correct information for Snap Kit has been challenging.  [You can read about it here](https://medium.com/adventures-in-ios-mobile-app-development)
