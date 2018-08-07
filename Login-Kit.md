@@ -14,7 +14,7 @@ Login Kit offers the following scopes:
 Login Kit iOS gives you access to two Snapchat features, login and identity. Logging in via Snapchat removes the obstacles of signup and login for new users. The display name and Bitmoji avatar give users a familiar identity within your app.
 
 ### Requirements
-* Client ID from the developer portal ![pending snapchat support](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/tree/master/images/pendingSupport.png)
+* Client ID from the developer portal **[Pending Snap Support](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/issues/2)**
 * iOS version 10.0+
 
 ### Getting started
@@ -22,8 +22,8 @@ In your app project in Xcode, add SCSDKCoreKit.framework and SCSDKLoginKit.frame
 
 **Add the following fields in your application’s Info.plist file:**
 
-* SCSDKClientId (string): Your application’s client ID ![pending snapchat support](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Doc/images/pendingSupport.png)
-* SCSDKRedirectUrl (string): The URL that will handle and complete login requests; must be a valid URL in the form foo://bar — without bar, redirects will fail ![pending snapchat support](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Doc/images/pendingSupport.png)
+* SCSDKClientId (string): Your application’s client ID **[Pending Snap Support](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/issues/2)**
+* SCSDKRedirectUrl (string): The URL that will handle and complete login requests; must be a valid URL in the form foo://bar — without bar, redirects will fail 
 * SCSDKScopes (string-array): The scopes of access your application will request from the user; see Understanding Scopes section above
 * LSApplicationQueriesSchemes (string-array): Must contain snapchat, bitmoji-sdk, and itms-apps
 * CFBundleURLSchemes (string-array): Must contain your redirect URL’s scheme — so if your redirect URL is my-app://abc/xy/z, this field would contain my-app
