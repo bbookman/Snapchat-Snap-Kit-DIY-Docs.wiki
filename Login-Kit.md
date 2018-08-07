@@ -22,8 +22,8 @@ In your app project in Xcode, add SCSDKCoreKit.framework and SCSDKLoginKit.frame
 
 **Add the following fields in your application’s Info.plist file:**
 
-* SCSDKClientId (string): Your application’s client ID
-* SCSDKRedirectUrl (string): The URL that will handle and complete login requests; must be a valid URL in the form foo://bar — without bar, redirects will fail
+* SCSDKClientId (string): Your application’s client ID ![pending snapchat support](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Doc/images/pendingSupport.png)
+* SCSDKRedirectUrl (string): The URL that will handle and complete login requests; must be a valid URL in the form foo://bar — without bar, redirects will fail ![pending snapchat support](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Doc/images/pendingSupport.png)
 * SCSDKScopes (string-array): The scopes of access your application will request from the user; see Understanding Scopes section above
 * LSApplicationQueriesSchemes (string-array): Must contain snapchat, bitmoji-sdk, and itms-apps
 * CFBundleURLSchemes (string-array): Must contain your redirect URL’s scheme — so if your redirect URL is my-app://abc/xy/z, this field would contain my-app
