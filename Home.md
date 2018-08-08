@@ -1,4 +1,5 @@
 # Snapchat Snap Kit
 * [Login Kit](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/wiki/Login-Kit)
+* [Repositories](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/wiki/Repositories)
 * [Tutorials, blogs, and anything else Snap Kit](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/wiki/Tutorials,-Blogs-and-anything-else-Snap-Kit)
 * [Crazy Snapchat Support Saga - follow the pain here](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/wiki/Crazy-Support-Saga)
