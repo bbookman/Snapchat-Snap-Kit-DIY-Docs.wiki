@@ -1,0 +1,1 @@
+* [Location-aware Snapchat stickers with Snap Kit + HERE](https://developer.here.com/blog/here-maps-snap-kit)
