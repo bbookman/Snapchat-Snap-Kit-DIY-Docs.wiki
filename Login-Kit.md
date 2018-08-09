@@ -30,3 +30,8 @@ In your app project in Xcode, add SCSDKCoreKit.framework and SCSDKLoginKit.frame
 
 **Note:** In the [Snap Kit developer portal](https://kit.snapchat.com/portal/apps/), add the same URL you put in Info.plist to your app's Redirect URLs. Without this, you'll get an error when your app tries to open Snapchat for OAuth.
 
+_*DIY INSERT*_
+**SCSDKRedirectUrl**
+The redirect URL itself doesn't need to have any meaning associated with it - so in general, the only real criteria would be to pick a URL with a scheme that is unlikely to collide with a scheme of another app.
+
+If your app already has a URL scheme that it uses, then you'd probably just want to reuse that. Otherwise, a URL scheme of brucebookman might work well for you. In your case then, you may want to use the redirect URL brucebookman://snap-kit/auth.
