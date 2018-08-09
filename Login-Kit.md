@@ -23,7 +23,7 @@ In your app project in Xcode, add SCSDKCoreKit.framework and SCSDKLoginKit.frame
 **Add the following fields in your application’s Info.plist file:**
 
 * SCSDKClientId (string): Your application’s client ID **_(see below in DIY section)_**
-* SCSDKRedirectUrl (string): The URL that will handle and complete login requests; must be a valid URL in the form foo://bar — without bar, redirects will fail [Pending Snap Support](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/issues/4)
+* SCSDKRedirectUrl (string): The URL that will handle and complete login requests; must be a valid URL in the form foo://bar — without bar, redirects will fail **_(see below in DIY section)_**
 * SCSDKScopes (string-array): The scopes of access your application will request from the user; see Understanding Scopes section above
 * LSApplicationQueriesSchemes (string-array): Must contain snapchat, bitmoji-sdk, and itms-apps
 * CFBundleURLSchemes (string-array): Must contain your redirect URL’s scheme — so if your redirect URL is my-app://abc/xy/z, this field would contain my-app
@@ -31,6 +31,14 @@ In your app project in Xcode, add SCSDKCoreKit.framework and SCSDKLoginKit.frame
 **Note:** In the [Snap Kit developer portal](https://kit.snapchat.com/portal/apps/), add the same URL you put in Info.plist to your app's Redirect URLs. Without this, you'll get an error when your app tries to open Snapchat for OAuth.
 
 ### _*DIY INSERT START*_
+
+**SCSDKClientId**
+
+The **SCSDKClientId** is the Development App Info **OATH CLIENT ID** for development purposes, and the App Info OAUTH CLIENT ID for production
+
+It's the one on the right in this screen grab
+
+![Dev portal](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/blob/master/images/devportal1.png)
 
 **SCSDKRedirectUrl**
 The redirect URL itself doesn't need to have any meaning associated with it - so in general, the only real criteria would be to pick a URL with a scheme that is unlikely to collide with a scheme of another app.
