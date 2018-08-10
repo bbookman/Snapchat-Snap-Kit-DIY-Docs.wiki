@@ -59,7 +59,9 @@ And
 ```
 
 A note from a snapchat dev:
-The redirect URL itself doesn't need to have any meaning associated with it - so in general, the only real criteria would be to pick a URL with a scheme that is unlikely to collide with a scheme of another app.
 
-If your app already has a URL scheme that it uses, then you'd probably just want to reuse that. Otherwise, a URL scheme of brucebookman might work well for you. In your case then, you may want to use the redirect URL brucebookman://snap-kit/auth.
+> The redirect URL itself doesn't need to have any meaning associated with it - so in general, the only real criteria would be to pick a URL with a scheme that is unlikely to collide with a scheme of another app.
+
+> If your app already has a URL scheme that it uses, then you'd probably just want to reuse that. Otherwise, a URL scheme of brucebookman might work well for you. In your case then, you may want to use the redirect URL brucebookman://snap-kit/auth.
+
 ### _*DIY INSERT END*_
