@@ -42,6 +42,23 @@ It's the one on the right in this screen grab
 ![Dev portal](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/blob/master/images/devportal1.png)
 
 **SCSDKRedirectUrl**
+
+The SCSDKRedirectUrl and the CFBundleURLSchemes are related, as well as the value to place in the Snapchat Developer Portal.
+
+The values **can be** completely made up.  As long as the values match and are **unique** (see below).  For example, if my app is named _This Crazy App_ I could set these values:
+```xml
+<key>CFBundleURLSchemes</key>
+                <array>
+                    <string>thiscrazyapp</string>
+                </array>
+```
+And
+```xml
+<key>SCSDKRedirectUrl</key>
+        <string>thiscrazyapp://myapp</string>
+```
+
+A note from a snapchat dev:
 The redirect URL itself doesn't need to have any meaning associated with it - so in general, the only real criteria would be to pick a URL with a scheme that is unlikely to collide with a scheme of another app.
 
 If your app already has a URL scheme that it uses, then you'd probably just want to reuse that. Otherwise, a URL scheme of brucebookman might work well for you. In your case then, you may want to use the redirect URL brucebookman://snap-kit/auth.
