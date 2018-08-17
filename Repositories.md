@@ -1,2 +1,3 @@
-* [SnapKitSample-iOS](https://github.com/kboy-silvergym/SnapKitSample-iOS) This is an unofficial demo app of the Snap Kit produced by SnapChat ***Fantastic resource**
+* [SnapKitSample-iOS](https://github.com/kboy-silvergym/SnapKitSample-iOS) This is an unofficial demo app of the Snap Kit produced by SnapChat ** Fantastic resource **
+* [Snap Kit + Here Map Sticker](https://github.com/bbookman/Snapchat-Snap-Kit-Demo-Here)
 * [Here Snap Kit Example](https://github.com/heremaps/developer-blog/tree/master/here-snapkit) HERE Developer integration with Snap Kit. Learn how to send location-aware stickers to the Snapchat camera
