@@ -1,1 +1,8 @@
 * [What We Eating Today](https://itunes.apple.com/us/app/what-we-eating-today/id1397506376)
+* [Postmates](https://postmates.com/)
+* [Pandora](https://itunes.apple.com/us/app/pandora-music/id284035177)
+* [Tinder](https://itunes.apple.com/bb/app/tinder/id547702041)
+* [Poshmark](https://itunes.apple.com/us/app/poshmark/id470412147)
+* [GIFY](https://itunes.apple.com/us/app/giphy-the-gif-search-engine/id974748812)
+* [Quip](https://quip.com/)
+* [ScoreStream](https://itunes.apple.com/us/app/scorestream-sports-scores/id514772744)
