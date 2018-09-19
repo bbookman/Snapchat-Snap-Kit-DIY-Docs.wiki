@@ -1,6 +1,6 @@
 # Snapchat Snap Kit
-* [Login Kit](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/wiki/Login-Kit)
-* [Knowledge Base](temp)
+* [Knowledge Base](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/wiki/Knowledge-Base)
+* [Login Kit DIY Docs](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/wiki/Login-Kit)
 * [Repositories](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/wiki/Repositories)
 * [Tutorials, blogs, and anything else Snap Kit](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/wiki/Tutorials,-Blogs-and-anything-else-Snap-Kit)
 * [List of Apps Known to Use Snap Kit](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/wiki/List-of-Apps-Known-to-Use-Snap-Kit)
