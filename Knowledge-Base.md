@@ -1,4 +1,4 @@
 Since Snap won't bother with a Knowlege Base for Snap Kit, this will have to do.  As issues are identified and solutions found, a child page will be created and the link will be listed below:
 
 * [Snap Kit Server responded with an unexpected status code connecting to api.startSnapping](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/wiki/Snap-Kit-Server-responded-with-an-unexpected-status-code-connecting-to-api.startSnapping)
-* [canOpenURL: failed for URL: "bitmoji-sdk://" - error: "The operation couldn’t be completed]
+* [canOpenURL: failed for URL: "bitmoji-sdk://" - error: "The operation couldn’t be completed](https://github.com/bbookman/Snapchat-Snap-Kit-DIY-Docs/wiki/canOpenURL:-failed-for-URL:-%22bitmoji-sdk:--%22---error:-%22The-operation-couldn%E2%80%99t-be-completed%22-on-iOS)
